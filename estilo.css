@@ -1,0 +1,67 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f9f9f9, #d3e0ea);
+    color: #222;
+    padding: 30px;
+    text-align: center;
+  }
+  
+  h1 {
+    margin-bottom: 40px;
+    font-weight: 700;
+  }
+  
+  .btn {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    margin: 0 15px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 8px rgba(74, 144, 226, 0.4);
+  }
+  
+  .btn:hover {
+    background-color: #357ABD;
+    transform: scale(1.05);
+  }
+  
+  .btn:active {
+    background-color: #2a5c9e;
+    transform: scale(0.95);
+  }
+  
+  .mensaje {
+    margin-top: 40px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #555;
+    opacity: 0;
+    animation: fadeIn 0.8s forwards;
+  }
+  
+  .mensaje.active {
+    color: #e94e77;
+    animation: pulse 1.2s infinite;
+  }
+  
+  /* Animaciones */
+  
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+    }
+  }
+  
+  @keyframes pulse {
+    0%, 100% {
+      text-shadow: 0 0 10px #e94e77;
+    }
+    50% {
+      text-shadow: 0 0 20px #e94e77;
+    }
+  }
+  
